@@ -27,7 +27,7 @@ const CS = () => {
   const [audio] = useState(new Audio(window.location.origin + "/assets/sounds/pageflip.mp3"));
   const [audioError, setAudioError] = useState(false);
 
-  var maxPage = 10;
+  var maxPage = 12;
 
   const [currentPage, setCurrentPage] = useState(0);
 
